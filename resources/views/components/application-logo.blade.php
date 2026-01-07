@@ -1,0 +1,1 @@
+<img class="h-16 w-16" src="{{ asset('imgs/logo.svg') }}" alt="app logo">
